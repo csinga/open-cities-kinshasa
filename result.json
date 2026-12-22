@@ -1,0 +1,34 @@
+{
+  "unique_exposed": 3,
+  "counts": {
+    "both": 2,
+    "neither": 1,
+    "flood": 1
+  },
+  "assets": {
+    "School": {
+      "kind": "school",
+      "hazards": "both",
+      "overlap_cells": 1,
+      "affected_fraction": 0.5
+    },
+    "Route 1": {
+      "kind": "road",
+      "hazards": "both",
+      "overlap_cells": 0,
+      "affected_fraction": 1.0
+    },
+    "House": {
+      "kind": "building",
+      "hazards": "neither",
+      "overlap_cells": 0,
+      "affected_fraction": 0.0
+    },
+    "Clinic": {
+      "kind": "clinic",
+      "hazards": "flood",
+      "overlap_cells": 0,
+      "affected_fraction": 1.0
+    }
+  }
+}
